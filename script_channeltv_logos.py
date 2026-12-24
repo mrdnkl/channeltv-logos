@@ -52,8 +52,19 @@ if token:
 # ---------------- HELPERS ---------------- #
 
 def normalize(name: str) -> str:
-  return (
-      name.lower()
+  name = name.lower()
+  parts = name.rsplit("-", 1)
+  country_suffix = ""
+  if (
+      len(parts) == 2
+      and len(parts[1]) == 2
+      and parts[1].isascii()
+      and parts[1].isalpha()
+  ):
+    name, country_suffix = parts
+
+  normalized = (
+      name
       .replace("&", "and")
       .replace("tv", "")
       .replace("channel", "")
@@ -61,6 +72,7 @@ def normalize(name: str) -> str:
       .replace("_", "")
       .replace(" ", "")
   )
+  return f"{normalized}.{country_suffix}" if country_suffix else normalized
 
 def to_raw_url(local_path: Path) -> str:
   rel = local_path.as_posix().lstrip("/")
