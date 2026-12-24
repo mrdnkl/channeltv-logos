@@ -1,4 +1,4 @@
-name: Channeltv Logos & M3U Update
+name: Channeltv Logos Update
 
 # Trigger daily at 02:00 UTC or manual trigger
 on:
@@ -32,7 +32,7 @@ jobs:
           python -m pip install --upgrade pip
           pip install requests svglib reportlab beautifulsoup4
 
-      # Step 4: Run the unified multi-source logo + M3U script
+      # Step 4: Run the unified Channeltv logos
       - name: Generate Channeltv logos
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -50,7 +50,7 @@ jobs:
 
           # Commit only if there are actual changes
           if ! git diff --cached --quiet; then
-            git commit -m "Auto-update: Channeltv logos & M3U"
+            git commit -m "Auto-update: Channeltv logos"
             git push
           else
             echo "No changes detected, skipping commit."
