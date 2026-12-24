@@ -24,9 +24,11 @@ jobs:
         with:
           python-version: "3.11"
 
-      # Step 3: Install dependencies
+      # Step 3: Install system & Python dependencies
       - name: Install dependencies
         run: |
+          sudo apt-get update
+          sudo apt-get install -y libcairo2
           python -m pip install --upgrade pip
           pip install requests svglib reportlab beautifulsoup4
 
@@ -37,11 +39,11 @@ jobs:
       # Step 5: Commit only changed files
       - name: Commit & push changes
         run: |
-          git config user.name "github-actions"
-          git config user.email "github-actions@github.com"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@https://github.com"
 
-          # Stage only changes inside v1
-          git add v1/*
+          # Stage all additions, modifications, and deletions inside v1
+          git add -A v1/
 
           # Commit only if there are actual changes
           if ! git diff --cached --quiet; then
