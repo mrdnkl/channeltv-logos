@@ -17,7 +17,7 @@ RAW_TVLOGOS_BASE = (
     "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries"
 )
 YOUR_REPO_RAW_BASE = (
-    "https://githubusercontent.com"
+    "https://raw.githubusercontent.com/mrdnkl/channeltv-logos/main"
 )
 
 ROOT = Path("v1")
