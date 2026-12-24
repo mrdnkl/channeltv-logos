@@ -24,7 +24,7 @@ ROOT = Path("v1")
 COUNTRIES = ROOT / "countries"
 INDEX_FILE = ROOT / "index.json"
 MAPPING_FILE = ROOT / "logo-mapping.json"
-SHA_CACHE_FILE = ROOT / ".sha-cache.json"
+SHA_CACHE_FILE = ROOT / "sha-cache.json"
 
 # ---------------- SESSION + RETRIES ---------------- #
 session = requests.Session()
