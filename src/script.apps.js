@@ -1,8 +1,8 @@
 "use strict";
 (function () {
-  const INDEX_URL = "./v2/index.json";
-  const MAPPING_URL = "./v2/logo-mapping.json";
-  const RAW_LOGO_BASE = "https://raw.githubusercontent.com/mrdnkl/channeltv-logos/main/v2/countries";
+  const INDEX_URL = "./v1/index.json";
+  const MAPPING_URL = "./v1/logo-mapping.json";
+  const RAW_LOGO_BASE = "https://raw.githubusercontent.com/mrdnkl/channeltv-logos/main/v1/countries";
   const IMAGE_FILE = /\.(?:png|jpe?g|gif|svg|webp|avif)$/i;
   const ACRONYMS = new Set([
     "abc","bbc","bein","cbs","cnn","dvb","espn","fox","hd","hbo","hq","itv","mtv","nbc","sd","tv","uhd","usa","4k",
