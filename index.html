@@ -488,7 +488,7 @@
           lookup.keyByCompact.set(compactKey, key.trim());
         }
 
-        const match = url.match(/\/v2\/countries\/([^/]+)\/([^/?#]+)/i);
+        const match = url.match(/\/v1\/countries\/([^/]+)\/([^/?#]+)/i);
         if (match) {
           const countrySlug = normalizeKey(decodeURIComponent(match[1]));
           const fileName = normalizeKey(decodeURIComponent(match[2]));
