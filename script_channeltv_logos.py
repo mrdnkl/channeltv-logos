@@ -12,10 +12,10 @@ from svglib.svglib import svg2rlg
 
 # ---------------- CONFIG ---------------- #
 TVLOGOS_ZIP_URL = (
-    "https://api.github.com/repos/tv-logo/tv-logos/contents/countries"
+    "https://github.com"
 )
 IPTV_ORG_JSON_URL = "https://iptv-org.github.io/api/channels.json"
-REPO_RAW_BASE = "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries"
+REPO_RAW_BASE = "https://githubusercontent.com"
 
 MULTI_M3U_SOURCES = [
     "https://iptv-org.github.io/iptv/index.m3u",
